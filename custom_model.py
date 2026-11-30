@@ -10,7 +10,7 @@ class CUSTOM_AI_MODEL:
             return
 
         self.agent = DQNAgent(input_size=38)
-        self.agent.load("saved_models/dqn_best.pth")
+        self.agent.load("saved_models/finetune_best.pth")
         self.agent.epsilon = 0.0
         self.agent.model.eval()
 

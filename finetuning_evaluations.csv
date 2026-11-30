@@ -1,0 +1,7 @@
+average_pieces,median_pieces,minimum_pieces,p10_pieces,maximum_pieces,average_lines,average_holes,games,episode,stage
+281.69,259.5,34,129.3,678,103.6,14.35,100,137500,original
+298.75,261.0,80,138.6,890,110.54,14.84,100,137600,finetuning
+280.25,244.5,55,148.9,807,102.79,14.11,100,137700,finetuning
+295.57,289.5,37,137.6,890,109.09,14.96,100,137800,finetuning
+280.91,247.0,49,137.8,679,102.92,14.87,100,137900,finetuning
+281.56,252.5,94,151.0,1099,103.46,14.13,100,138000,finetuning
