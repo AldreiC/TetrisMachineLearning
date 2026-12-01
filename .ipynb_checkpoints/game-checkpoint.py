@@ -1,4 +1,4 @@
-from tetris_a.board import Board
+from board import Board
 from time import sleep
 from greedy import Greedy_AI
 from genetic import Genetic_AI
